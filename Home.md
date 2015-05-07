@@ -8,7 +8,7 @@ If a developer's goal was to be performant, [`OS.File`](https://developer.mozill
 Due to this reason, an approach using [zip.js](http://gildas-lormeau.github.io/zip.js/) was taken, allowing for performant, off-mainthread , file manipulation.
 
 ## Pending Work
-The native file dialog functions of the privileged scope rely on [`nsIFile`](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile), so dependence on this interface cannot be completely removed as of yet. However [js-ctypes](https://developer.mozilla.org/en-US/docs/Mozilla/js-ctypes) can be implemented purely to remove dependence [`nsIFile`](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile).
+The native file dialog functions of the privileged scope rely on [`nsIFile`](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile), so dependence on this interface cannot be completely removed as of yet. However [js-ctypes](https://developer.mozilla.org/en-US/docs/Mozilla/js-ctypes) can be implemented to remove [`nsIFile`](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile) dependence.
 
 ## Future Work
 The [zip.js](http://gildas-lormeau.github.io/zip.js/) interface is based on the [HTML5 File API](https://developer.mozilla.org/en-US/docs/Web/API/File), it may be worthwhile to shift basis to the OS.File interface. Performance difference between the [HTML5 File API](https://developer.mozilla.org/en-US/docs/Web/API/File) and [`OS.File`](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm) may be the same as they were introduced around the same time frames.
