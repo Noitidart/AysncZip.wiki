@@ -5,7 +5,7 @@ The current methods for compressing and decompressing zip files from add-ons dep
 
 If a developer's goal was to be performant, [`OS.File`](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm) would be used. If zip functionality was needed, an unfavorable mix of the mentioned `nsI*` interfaces and [`OS.File`](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm) cannot be avoided. Aside from the downside of mixing synchronous with asynchronous functionality, some redundancies between [`OS.File`](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm) and [`nsIFile`](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile) will have to be take place.
 
-Due to this reason, an approach using [zip.js](http://gildas-lormeau.github.io/zip.js/) was taken, allowing for performant, off-mainthread , file manipulation.
+Due to this reason, an approach using [zip.js](http://gildas-lormeau.github.io/zip.js/) was taken, allowing for performant, off-mainthread, file manipulation.
 
 ## Pending Work
 The native file dialog functions of the privileged scope rely on [`nsIFile`](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile), so dependence on this interface cannot be completely removed as of yet. However [js-ctypes](https://developer.mozilla.org/en-US/docs/Mozilla/js-ctypes) can be implemented to remove [`nsIFile`](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile) dependence.
