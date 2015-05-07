@@ -1,4 +1,4 @@
-This add-on was written as a demonstration to leverage the latest Mozilla technologies. [OS.File](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm) is a fully asynchronous method to handle files from the privileged Javascript scope.
+This add-on was written as a demonstration to leverage the latest [Mozilla technologies](https://developer.mozilla.org/en-US/). [OS.File](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm) is a fully asynchronous method to handle files from the privileged Javascript scope.
 
 The current methods for compressing and decompressing zip files from add-ons depends on the [nsIZipWriter](https://developer.mozilla.org/en-US/docs/XPCOM_Interface_Reference/nsIZipWriter) and [nsIZipReader](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIZipReader) interfaces. This has the downside of reliance on the synchronous [nsIFile](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIFile) system, which is less preferred then [OS.File](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm).
 
